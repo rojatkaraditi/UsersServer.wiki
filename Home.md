@@ -5,8 +5,10 @@
 ### `For side heading`
 
 //Use the below code for images
+
 <img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
 [Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+
 //Images code ends here
 
 1. Bullet 1
