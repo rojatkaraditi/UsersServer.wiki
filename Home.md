@@ -90,36 +90,83 @@ We have used MongoDB database for our application. The database resides on an At
 
  ## **Mobile Application**
 
-### `For side heading`
+### `Login Screen`
 
-//Use the below code for images
+The screenshot as shown above is the login screen and we have two buttons in the screen which is the sign in and the sign up button
 
 <img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
 [Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
 
-//Images code ends here
+`Design`
 
-1. Bullet 1
+In the login screen, there are four components. One is for entering the username and the other is for entering the password. If the user clicks on the login button then the user will be logged in after checking the credentials. This screen has a signup component where the user will be redirected to the signup screen explained in the next section.
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+`Implementation`
 
-2.  Bullet 2
+> * The user can enter his username and password and login from this screen.
+> * Clicking on the signup button will redirect the user to the signup screen as shown in the screenshot below
+> * If the username and password are incorrect then incorrect username and password error will be thrown.
+> * The details about the api and its information details can be found at "this link".
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+`System Design`
 
-3. Bullet 3
+The API regarding the login screen is mentioned in the above sections. Once the user logs in then the username:password is converted to base64 and checked in the header for the authentication. If the user logs in successfully then he/she will get a token key. This token key is used everywhere in the application and used to get the response until the session times out. The token key is saved in shared preferences. Once the user opens the application the system will check for existing token key in the shared preference. If a token key is available then the system will check if the token key is valid or not as explained in the above section. If the token key is valid then the user will be redirected the user lists page or it throws an error saying that session is expired. Please log in again.
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+### SignUp Screen
 
-### `Side Heading 2`
+The screenshot as shown above is the sign up screen.
 
-> * Points
-> * Points
-> * Points
-> * Points
-> * Points
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
+[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
 
-### `Side Heading 3`
-- Points
+`Design`
 
-- Points
+In the sign up screen the user has to enter their details and a new user login will be created.
+
+`Implementation`
+
+1. The user needs to enter the details in the screen.
+2. Age should be a valid number.
+3. Password length should be min 6 and max of 20 letters.
+4. The email id is unique here so if the user enters a different email id then a duplicate email id error will be thrown. 
+
+When the user clicks on sign up then all the above validations will be done and if all the information is then the user information will be saved in the database and the user will be redirected to the users list page.
+
+`System Design`
+
+The API regarding the login screen is mentioned in the above sections. Once the user enters his/her details a proper validation will take place and the user will be redirected to the user activity page. Once the user enters the password then the password will be enoded to the 64 bit and saved to the database. The saving mechanism and the API are explained in the above sections.
+
+### UserListInfo Activity
+
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
+[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+
+The UserInfo activity screen looks like as shown in the above screenshot.
+
+`Design`
+
+In the UserInfo activity screen, all the users present in the database are displayed with their first name, last name, gender, email, and age.
+
+`Implementation`
+
+> * The list of users is displayed on this screen.
+> * The logged in user can filter the other users based on their first name, last name, email, and their gender.
+> * From the left navigation bar the user can see his/her profile and email id.
+
+The below screenshot shows how the navigation bar is displayed. 
+
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
+[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+
+It has two buttons one is the profile and the other one is the logout.
+> * Clicking on logout will logout from the app. (the session is ended and the token key is deleted)
+> * Clicking on the profile will go to the profile activity as shown in the below screenshot.
+
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
+[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+
+> * All the information of the user is displayed in this screen
+> * Clicking on the edit profile enables the user to edit his/her details.
+> * The user is allowed to edit his personal information such as first name, last name, gender and age.
+> * The email of the user is unique so the user cannot edit their email.
+
