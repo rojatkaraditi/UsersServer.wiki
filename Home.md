@@ -131,7 +131,7 @@ When the user clicks on sign up then all the above validations will be done and 
 
 `System Design`
 
-The API regarding the login screen is mentioned in the above sections. Once the user enters his/her details a proper validation will take place and the user will be redirected to the user activity page. Once the user enters the password then the password will be enoded to the 64 bit and saved to the database. The saving mechanism and the API are explained in the above sections.
+The API regarding the sign up screen is mentioned in the above sections. Once the user enters his/her details a proper validation will take place and the user will be redirected to the user activity page. Once the user enters the password then the password will be enoded to the 64 bit and saved to the database. The saving mechanism and the API are explained in the above sections.
 
 ### 3. UserListInfo Activity
 
@@ -143,6 +143,7 @@ The UserInfo activity screen looks like as shown in the above screenshot.
 `Design`
 
 In the UserInfo activity screen, all the users present in the database are displayed with their first name, last name, gender, email, and age.
+There are filters present for the users.
 
 `Implementation`
 
@@ -166,6 +167,11 @@ It has two buttons one is the profile and the other one is the logout.
 > * Clicking on the edit profile enables the user to edit his/her details.
 > * The user is allowed to edit his personal information such as first name, last name, gender and age.
 > * The email of the user is unique so the user cannot edit their email.
+
+`System Design`
+
+The API regarding the login screen is mentioned in the above sections. First using the token in the shared preference list of users is got from the API's. If the token is expired then the user will be redirected to the sign-in screen. Clicking on the logout in the sidebar will delete the token from the shared preference and the user has to login in again to go back to the user list screen. Clicking on the edit profile button allows the user to edit his/her personal information as mentioned above.
+
 
 4. ## **External Links**
 **_Source code_**
