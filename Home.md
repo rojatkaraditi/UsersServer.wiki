@@ -84,18 +84,15 @@ We have used MongoDB database for our application. The database resides on an At
 - email : Email ID of user. This is a unique field, hence no two records can have the same email id (since it is used for user login)
 - password : Hashed value of user password.
 
-
-
-                    
-
+                  
  ## **Mobile Application**
 
 ### 1. Login Screen
 
 The screenshot as shown above is the login screen and we have two buttons in the screen which is the sign in and the sign up button
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
-[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/sigin_page.jpg" width="200" height="395"><br>
+[Login Screen](https://github.com/rojatkaraditi/UsersServer/blob/master/images/sigin_page.jpg)
 
 `Design`
 
@@ -116,8 +113,8 @@ The API regarding the login screen is mentioned in the above sections. Once the 
 
 The screenshot as shown above is the sign up screen.
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
-[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/signUp_page.jpg" width="200" height="395"><br>
+[Sign Up Screen](https://github.com/rojatkaraditi/UsersServer/blob/master/images/signUp_page.jpg)
 
 `Design`
 
@@ -138,8 +135,8 @@ The API regarding the login screen is mentioned in the above sections. Once the 
 
 ### 3. UserListInfo Activity
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
-[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/user_list_page.jpg" width="200" height="395"><br>
+[User List Info](https://github.com/rojatkaraditi/UsersServer/blob/master/images/user_list_page.jpg)
 
 The UserInfo activity screen looks like as shown in the above screenshot.
 
@@ -155,15 +152,15 @@ In the UserInfo activity screen, all the users present in the database are displ
 
 The below screenshot shows how the navigation bar is displayed. 
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
-[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/sideBar_page.jpg" width="200" height="395"><br>
+[Navigation Bar](https://github.com/rojatkaraditi/UsersServer/blob/master/images/sideBar_page.jpg)
 
 It has two buttons one is the profile and the other one is the logout.
 > * Clicking on logout will logout from the app. (the session is ended and the token key is deleted)
 > * Clicking on the profile will go to the profile activity as shown in the below screenshot.
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
-[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
+<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/edit_profile_page.jpg" width="200" height="395"><br>
+[Edit Profile Screen](https://github.com/rojatkaraditi/UsersServer/blob/master/images/edit_profile_page.jpg)
 
 > * All the information of the user is displayed in this screen
 > * Clicking on the edit profile enables the user to edit his/her details.
@@ -172,11 +169,8 @@ It has two buttons one is the profile and the other one is the logout.
 
 4. ## **External Links**
 **_Source code_**
-https://github.com/monesa-git/Advanced-Android-Projects/tree/master/ChatApp
+https://github.com/rojatkaraditi/UsersServer/tree/master/App4
 
 **_Youtube Video_**
 https://youtu.be/5qNh-Ms-AqI
-
-**_User experience Design Link_**
-https://xd.adobe.com/view/241d0e96-73fb-42da-9b98-be81c5b8c99f-714e/
 
