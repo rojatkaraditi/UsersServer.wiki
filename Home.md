@@ -90,7 +90,7 @@ We have used MongoDB database for our application. The database resides on an At
 
  ## **Mobile Application**
 
-### `Login Screen`
+### 1. Login Screen
 
 The screenshot as shown above is the login screen and we have two buttons in the screen which is the sign in and the sign up button
 
@@ -112,7 +112,7 @@ In the login screen, there are four components. One is for entering the username
 
 The API regarding the login screen is mentioned in the above sections. Once the user logs in then the username:password is converted to base64 and checked in the header for the authentication. If the user logs in successfully then he/she will get a token key. This token key is used everywhere in the application and used to get the response until the session times out. The token key is saved in shared preferences. Once the user opens the application the system will check for existing token key in the shared preference. If a token key is available then the system will check if the token key is valid or not as explained in the above section. If the token key is valid then the user will be redirected the user lists page or it throws an error saying that session is expired. Please log in again.
 
-### SignUp Screen
+### 2. SignUp Screen
 
 The screenshot as shown above is the sign up screen.
 
@@ -136,7 +136,7 @@ When the user clicks on sign up then all the above validations will be done and 
 
 The API regarding the login screen is mentioned in the above sections. Once the user enters his/her details a proper validation will take place and the user will be redirected to the user activity page. Once the user enters the password then the password will be enoded to the 64 bit and saved to the database. The saving mechanism and the API are explained in the above sections.
 
-### UserListInfo Activity
+### 3. UserListInfo Activity
 
 <img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
 [Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
@@ -169,4 +169,14 @@ It has two buttons one is the profile and the other one is the logout.
 > * Clicking on the edit profile enables the user to edit his/her details.
 > * The user is allowed to edit his personal information such as first name, last name, gender and age.
 > * The email of the user is unique so the user cannot edit their email.
+
+4. ## **External Links**
+**_Source code_**
+https://github.com/monesa-git/Advanced-Android-Projects/tree/master/ChatApp
+
+**_Youtube Video_**
+https://youtu.be/5qNh-Ms-AqI
+
+**_User experience Design Link_**
+https://xd.adobe.com/view/241d0e96-73fb-42da-9b98-be81c5b8c99f-714e/
 
